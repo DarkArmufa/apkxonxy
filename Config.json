@@ -1,4 +1,4 @@
 {
-const String baseUrl = "http://89.144.30.51:4045"; 
-const String apiBaseUrl = "http://89.144.30.51:4045"
+  "baseUrl": "http://89.144.30.51:4045",
+  "apiBaseUrl": "http://89.144.30.51:4045"
 }
